@@ -1,0 +1,6 @@
+{
+  "name": "LegalMate",
+  "description": "AI Legal Document Explainer & Legal Assistance Platform — understand the law, analyze contracts, and protect your rights in plain language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
